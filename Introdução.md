@@ -6,7 +6,7 @@
  - 01 Lâmpada RGB;
  - 01 Resistor de 180 Ohm;
  - 01 Módulo Bluetooth HC-05;
-Além dos materiais, usaremos softwares para dar procedimento ao protótipo. Os softwares serão: 
+ Além dos materiais, usaremos softwares para dar procedimento ao protótipo. Os softwares serão: 
  - Arduíno IDE;
  - MIT App Inventor;
-Para o controle do projeto, será utilizado os celulares com sistema Android dos integrantes do grupo.
+ Para o controle do projeto, será utilizado os celulares com sistema Android dos integrantes do grupo.
