@@ -1,24 +1,24 @@
 # Funcionalidades
 
-Estamos desenvolvendo esse projeto para programar Led’s RGB para que pessoas usem em um gabinete de computador gamer.
+Estamos desenvolvendo esse projeto para programar led’s RGB, para que as pessoas usem em um gabinete de computador gamer.
 
-O software vai trocar de cores conforme a programação feita por nós e escolhida pelo usuário.
+O software vai trocar de cores conforme a programação feita por nós, e escolhida pelo usuário.
 
-O usuário necessita desses Led’s para deixar seu gabinete mais bonito.
+O usuário necessita desses led’s para deixar seu gabinete mais bonito.
 
 ## Cenário 1: Ligar led
 
 Dado que o led está desligado
 E o computador esteja desligado
 Quando ligo o computador
-Logo o computador transmite um comando para o led
+Logo, o computador transmite um comando para o led
 Para que o led ligue junto com o computador
 
 ## Cenário 2: Led não desligou
 
 Dado que o led está ligado
 E o computador esteja desligado
-Logo o computador transmite um comando para o led
+Logo, o computador transmite um comando para o led
 Para que o led atualize sua situação
 E o led desligue
 
@@ -26,7 +26,7 @@ E o led desligue
 
 Dado que o led está desligado
 E o computador esteja ligado
-Logo o computador transmite um comando para o led
+Logo, o computador transmite um comando para o led
 Para que o led atualize sua situação
 E o led ligue
 
