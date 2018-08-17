@@ -1,8 +1,5 @@
-### **Requisito 1:** Controle de energia.
-Deve-se poder ligar e desligar o LED através do celular.
+### **Requisito 1:** Controle do LED.
+Deve-se poder controlar o funcionamento do LED (acender ou apagar cada cor individualmente e em conjunto) através do celular.
 
-### **Requisito 2:** Alteração de cor.
-Será possível alterar a cor do LED pelo celular.
-
-### Requisito 3: Temporizador.
-O usuário deverá ter a funcionalidade de controlar o tempo em que o LED ficará aceso.
+### Requisito 2: Temporizador.
+O usuário deverá ter a funcionalidade de controlar o tempo em que o LED ficará aceso de maneira automática.
