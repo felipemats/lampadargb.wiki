@@ -1,4 +1,4 @@
-### Arquitetura
+# Arquitetura
 
 Nosso protótipo terá a função de ligar e desligar a lampada led através do celular, no qual, o software terá uma tela com os botões para essa funcionalidade.
 
@@ -16,3 +16,28 @@ O LED é um componente eletrônico que, quando ocorre passagem de corrente elét
 [Artigo sobre leds](https://www.hella.com/online-services/assets/media/1168_LED_Competence_brochure_HELLA_PT.pdf)
 
 [Demonstração](https://www.youtube.com/watch?v=kO_5Zn_7wLM)
+
+
+### Vantagens do LED
+
+
+A duração de uma lâmpada é medida em horas e configurada por sua vida útil – que 
+representa ao tempo de duração, em horas, mesmo que, com a depreciação, seu fluxo luminoso 
+aproxime a 70% do inicial; por sua vida mediana – que diz respeito ao tempo em que 50% das 
+lâmpadas permanecem acesas; e, por sua vida média – que corresponde a média aritmética do 
+tempo de duração das lâmpadas ensaiadas.
+ 
+Os fabricantes geralmente definem a vida mediana das lâmpadas por ser sempre o maior 
+valor. Mas, para os LEDs, é muito fundamental que seja usado o valor da vida útil, já que a 
+depreciação de 30% do fluxo ocorre muito antes da lâmpada queimar, necessitando a troca da 
+lâmpada no fim da sua vida útil.
+ 
+A média do tempo de vida de uma lâmpada LED é de 50 mil horas de consumo, podendo atingir 
+até 100 mil horas.
+
+O ato de desligar e ligar a lâmpada ou simplesmente usar continuamente não
+influencia no tempo útil.
+
+Assim, as lâmpadas podem durar de 10 a 30 anos, enquanto as
+incandescentes duram cerca de um ano. Além disso, a luminosidade não se altera ao longo da
+vida.
