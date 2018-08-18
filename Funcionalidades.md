@@ -6,34 +6,12 @@ O software vai trocar de cores conforme a programação feita por nós, e escolh
 
 O usuário necessita desses led’s para deixar seu gabinete mais bonito.
 
-## Cenário 1: Ligar led
+Requisito 1: Controle do LED.
+Cenário 1: Ligar led
 
 Dado que o led está desligado  
-E o computador esteja desligado  
-Quando ligo o computador  
-Logo, o computador transmite um comando para o led  
-Para que o led ligue junto com o computador  
-
-## Cenário 2: Led não desligou
-
-Dado que o led está ligado  
-E o computador esteja desligado  
-Logo, o computador transmite um comando para o led  
-Para que o led atualize sua situação  
-E o led desligue  
-
-## Cenário 3: Led não ligou
-
-Dado que o led está desligado  
-E o computador esteja ligado  
-Logo, o computador transmite um comando para o led  
-Para que o led atualize sua situação  
-E o led ligue  
-
-## Cenário 4: Troca de cor
-
-Dado que o led está ligado  
-E o computador esteja ligado  
-Quando executado um comando no computador  
-Para que o led mude de cor  
-O led deverá mudar sua cor conforme escolha do usuário  
+E que o estado do led esteja desligado no sistema  
+Quando atuo ligando o led  
+Então o sistema transmite o comando para o led  
+E o led liga ao receber os comandos  
+E envia a confirmação da ação  
