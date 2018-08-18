@@ -6,7 +6,7 @@ O software vai trocar de cores conforme a programação feita por nós, e escolh
 
 O usuário necessita desses led’s para deixar seu gabinete mais bonito.
 
-Requisito 1: Controle do LED.
+Requisito 1: Controle do LED.  
 Cenário 1: Ligar led
 
 Dado que o led está desligado  
