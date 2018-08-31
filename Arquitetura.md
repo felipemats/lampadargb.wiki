@@ -41,3 +41,13 @@ influencia no tempo útil.
 Assim, as lâmpadas podem durar de 10 a 30 anos, enquanto as
 incandescentes duram cerca de um ano. Além disso, a luminosidade não se altera ao longo da
 vida.
+
+### LEDs RGB
+
+LEDs que alteram de cor têm uma grande gama de aplicações, para utilizá-los é preciso um controlador RGB que se conecta entre a fonte de alimentação e a Fita LED RGB. 
+
+As luzes LED RGB são constantemente utilizados para dar relevância para peças de arte. Lojas, restaurantes, bares, hotéis usam para incluir um toque de cuidado ao ambiente ou atrair a atenção para um elemento específico. 
+
+Eles ficam muito bem em bares e ao longo prateleiras em restaurantes e clubes, porque eles constituem uma iluminação funcional e auxiliam a preservar o clima do local, também são superiores para eventos e festas. 
+
+Para a iluminação mais comum, você pode escolher um de nossos LEDs brancos ao inverso dos LEDs RGB. Mas se você deseja que sua iluminação estimule atenção, seja impressionante e tenha um poderoso impacto visual, os LEDs RGB são extremamente eficientes.
