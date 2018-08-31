@@ -3,11 +3,12 @@
 O projeto serve para fins estéticos, pois os LEDs RBG são decorativos que enfeitam seu eletrodoméstico, sendo muito utilizado em componentes de computadores, a tendência vem aumentando cada vez mais nos fãs de computadores.
 
  O material selecionado para a realização deste trabalho será: 
- - 01 Arduíno Uno;
- - 02 Resistores de 100 Ohm; 
- - 01 Lâmpada RGB;
- - 01 Resistor de 180 Ohm;
- - 01 Módulo Bluetooth HC-05;
+ - 01 Arduíno Uno R3;
+ - 06 Led RGB;
+ - 65 Jumpers para protoboard;
+ - 01 Módulo Bluetooth HC-06;
+ - 01 Protoboard 830 pontos;
+ - 18 Resistores de 220R; 
 
  Além dos materiais, usaremos softwares para dar procedimento ao protótipo. Os softwares serão: 
  - Arduíno IDE;
