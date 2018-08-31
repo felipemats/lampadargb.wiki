@@ -3,16 +3,18 @@
 
 A escolha pelo arduíno Uno, leva-se em consideração sua facilidade para quem está começando a interagir com arduíno, com hardware mínimo, sua programação é simples e a conectividade USB faz com que facilite bastante a vida dos programadores.
 
-Preço: R$ 55,90
+Preço: R$ 39,90
 
-Link Mercado Livre: https://bit.ly/2nu3EEA
+Link Baú da Eletrônica: https://bit.ly/2ikZt9B
 
-## Módulo Bluetooth HC-05
+## Módulo Bluetooth HC-06
 
 ![](https://mlstaticquic-a.akamaihd.net/modulo-bluetooth-serial-hc-05-shield-arduino-D_NQ_NP_862857-MLB27014993940_032018-F.webp)
 
-O Módulo Bluetooth é necessário no trabalho para fazer a conexão do arduíno com o celular, para enviar os comandos de execução do protótipo. O modelo HC-05 foi definido pela sua simplicidade, tem um alcance considerável para o projeto, além de ser acessível pelo preço e recomendado para quem é iniciante.
+O módulo Bluetooth HC-06 é utlizado para comunicação wireless entre o Arduino e outro dispositivo via bluetooth, por exemplo um aparelho celular, computador ou tablet. As informações recebidas pelo módulo são repassadas ao Arduino via serial.
 
-Preço: R$ 26,90
+O alcance do módulo da rede Bluetooth é de aproximadamente 10 metros. Esse módulo funciona apenas em modo slave (escravo), ou seja, ele permite que outros dispositivos se conectem à ele, mas não permite que ele próprio se conecte à outros dispositivos bluetooth.
 
-Link Mercado Livre: https://bit.ly/2OZRGir
+Preço: R$ 29,90
+
+Link Baú da Eletrônica: https://bit.ly/2N7Fj5J
