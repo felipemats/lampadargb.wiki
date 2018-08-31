@@ -9,7 +9,7 @@ Link Baú da Eletrônica: https://bit.ly/2ikZt9B
 
 ## Módulo Bluetooth HC-06
 
-![](https://mlstaticquic-a.akamaihd.net/modulo-bluetooth-serial-hc-05-shield-arduino-D_NQ_NP_862857-MLB27014993940_032018-F.webp)
+![](http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/h/c/hc-06_1.jpg)
 
 O módulo Bluetooth HC-06 é utlizado para comunicação wireless entre o Arduino e outro dispositivo via bluetooth, por exemplo um aparelho celular, computador ou tablet. As informações recebidas pelo módulo são repassadas ao Arduino via serial.
 
