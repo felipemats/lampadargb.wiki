@@ -1,4 +1,4 @@
-## Arduíno Uno
+## Arduino Uno R3
 ![](https://mlstaticquic-a.akamaihd.net/arduino-uno-r3-rev3-atmega328-cabo-usb-pronta-entrega-D_NQ_NP_141625-MLB25449481785_032017-F.webp)
 
 A escolha pelo arduíno Uno, leva-se em consideração sua facilidade para quem está começando a interagir com arduíno, com hardware mínimo, sua programação é simples e a conectividade USB faz com que facilite bastante a vida dos programadores.
