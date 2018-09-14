@@ -22,7 +22,10 @@ O modelo irá seguir o seguinte padrão:
 */
 ```
 ### **Código arduino**
-Para a programação no Arduino, será usada a IDE própria, fazendo uso da linguagem Wiring.
+Para a programação no Arduino, será usada a IDE própria, fazendo uso da linguagem Wiring. Mais informações disponíveis em: 
+
+* https://en.wikipedia.org/wiki/Wiring_(development_platform)
+
 O modelo será padronizado conforme as seguintes regras:
 
 * Toda ação ou criação deverá ter um comentário descrevendo a função do código
