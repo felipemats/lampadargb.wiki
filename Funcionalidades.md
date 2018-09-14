@@ -30,6 +30,7 @@
 **E** o programa falha em ligar o led  
 **Ou** o programa falha trocar a cor do led  
 **Então** o arduino devolve um relatório de erro ao sistema  
+**E** uma mensagem de erro aparece na tela do celular  
 
 
 ## Funcionalidade 2: Requisito 1 - Configuração de temporizador  
@@ -62,6 +63,7 @@
 **Quando** atuo o ligamento do temporizador no sistema   
 **E** o programa falha em ligar o temporizador  
 **Então** o arduino devolve um relatório de erro ao sistema  
+**E** uma mensagem de erro aparece na tela do celular  
 
 **Cenário 4: Falha em desligar o temporizador**
 
@@ -70,3 +72,4 @@
 **Quando** forço o desligamento do temporizador no sistema  
 **E** o programa falha em ligar o temporizador  
 **Então** o arduino devolve um relatório de erro ao sistema  
+**E** uma mensagem de erro aparece na tela do celular  
