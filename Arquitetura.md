@@ -1,9 +1,10 @@
 # Arquitetura
 
 ## Nosso protótipo terá as seguintes funções:  
-### - Ligar e desligar os led's  
-### - Trocar a cor conforme o usuário desejar  
-### - Ativar ou desativar um temporizador  
+ - Ligar e desligar os led's  
+ - Trocar a cor conforme o usuário desejar  
+ - Ativar ou desativar um temporizador  
+
 
 Na tela principal, irá conter um switch de liga/desliga, junto com uma paleta de cores onde o usuário poderá escolher livremente a cor que preferir e também um temporizador onde escolherá o tempo em minutos e segundos, que desligará o led após o tempo desejado.
 
