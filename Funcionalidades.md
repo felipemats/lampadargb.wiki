@@ -1,8 +1,7 @@
 # Funcionalidades
 
-## Funcionalidade 1: Controle do led  
+## Funcionalidade 1: Requisito 1 - Controle do led  
   
-### Requisito 1:  
 **SENDO** um usuário autenticado e com as permissões necessárias  
 **POSSO** enviar comandos para equipamentos  
 **PARA** atuar e consultar estado do equipamento  
@@ -33,9 +32,9 @@
 **Então** o arduino devolve um relatório de erro ao sistema  
 
 
-## Funcionalidade 2: Configuração de temporizador
+## Funcionalidade 2: Requisito 1 - Configuração de temporizador  
 
-### Requisito 1:
+
 **SENDO** um usuário autenticado e com as permissões necessárias  
 **POSSO** enviar comandos para equipamentos  
 **PARA** atuar e consultar estado do equipamento  
