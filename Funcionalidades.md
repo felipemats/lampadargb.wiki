@@ -29,11 +29,11 @@
   
 **Dado que** o computador está ligado  
 **E** o estado do led consta como ligado no sistema  
-**Quando** atuo o ligamento do computador 
-**Ou** atuo a troca de cor do led no sistema 
+**Quando** atuo o ligamento do computador  
+**Ou** atuo a troca de cor do led no sistema  
 **E** o computador falha em ligar o led  
 **Ou** falha em trocar a cor  
-**Então** o computador devolve um relatório de erro ao sistema 
+**Então** o computador devolve um relatório de erro ao sistema  
 
 
 ## Funcionalidade 2: Configuração de temporizador
