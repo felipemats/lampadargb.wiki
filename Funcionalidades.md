@@ -21,13 +21,13 @@
 **Quando** atuo a troca de cor do led pelo celular   
 **Então** o sistema transmite o comando para o led  
 **E** o led troca para a cor desejada ao receber os comandos  
-**E** envia a confirmação da atuação
+**E** envia a confirmação da atuação  
 
 **Cenário 3: Falha**
 
 **Quando** executo o comando de ligar o led  
-**Ou** trocar a cor do led
-**E** o sistema transmite o comando para o led
+**Ou** trocar a cor do led  
+**E** o sistema transmite o comando para o led  
 **E** o computador falha em ligar o led  
 **Ou** o computador falha trocar a cor do led  
 **Então** o computador devolve um relatório de erro ao sistema  
