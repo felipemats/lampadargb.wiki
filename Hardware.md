@@ -7,14 +7,14 @@ Preço: R$ 39,90
 
 Link Baú da Eletrônica: https://bit.ly/2ikZt9B
 
-## Módulo Bluetooth HC-06
-![](http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/h/c/hc-06_1.jpg)
+## Módulo WiFi ESP8266 Serial
+![](https://http2.mlstatic.com/modulo-wifi-esp8266-80211-serial-arduino-D_NQ_NP_944701-MLB20387850347_082015-F.jpg)
 
-O módulo Bluetooth HC-06 é utlizado para comunicação wireless entre o Arduino e outro dispositivo via bluetooth, por exemplo um aparelho celular, computador ou tablet. As informações recebidas pelo módulo são repassadas ao Arduino via serial.
+Este módulo WiFi ESP8266 suporta as redes 802.11 b/g/n, muito usadas atualmente, podendo trabalhar como um Ponto de Acesso (Acess Point) ou como uma Estação (Station), enviando e recebendo dados. 
 
-O alcance do módulo da rede Bluetooth é de aproximadamente 10 metros. Esse módulo funciona apenas em modo slave (escravo), ou seja, ele permite que outros dispositivos se conectem à ele, mas não permite que ele próprio se conecte à outros dispositivos bluetooth.
+A comunicação do módulo com o Arduino pode ser feita via serial utilizando os pinos RX e TX, podendo ser configurada através de comandos AT.
 
-Preço: R$ 29,90
+Preço: R$ 24,25
 
 Link Baú da Eletrônica: https://bit.ly/2N7Fj5J
 
