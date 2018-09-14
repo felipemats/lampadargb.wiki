@@ -28,9 +28,9 @@
 **Quando** executo o comando de ligar o led  
 **Ou** trocar a cor do led  
 **E** o sistema transmite o comando para o led  
-**E** o computador falha em ligar o led  
-**Ou** o computador falha trocar a cor do led  
-**Então** o computador devolve um relatório de erro ao sistema  
+**E** o programa falha em ligar o led  
+**Ou** o programa falha trocar a cor do led  
+**Então** o arduino devolve um relatório de erro ao sistema  
 
 
 ## Funcionalidade 2: Configuração de temporizador
@@ -62,7 +62,7 @@
 **Dado que** o estado do led consta como ligado no sistema  
 **Quando** atuo o ligamento do temporizador no sistema   
 **E** o programa falha em ligar o temporizador  
-**Então** o computador devolve um relatório de erro ao sistema  
+**Então** o arduino devolve um relatório de erro ao sistema  
 
 **Cenário 4: Falha em desligar o temporizador**
 
@@ -70,4 +70,4 @@
 **E** o temporizador esteja ativado  
 **Quando** forço o desligamento do temporizador no sistema  
 **E** o programa falha em ligar o temporizador  
-**Então** o computador devolve um relatório de erro ao sistema  
+**Então** o arduino devolve um relatório de erro ao sistema  
