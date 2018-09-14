@@ -1,14 +1,15 @@
 # Arquitetura
 
-Nosso protótipo terá a função de ligar e desligar a lampada led através do celular, no qual, o software terá uma tela com os botões para essa funcionalidade.
+## Nosso protótipo terá as seguintes funções:  
+### - Ligar e desligar os led's  
+### - Trocar a cor conforme o usuário desejar  
+### - Ativar ou desativar um temporizador  
 
-Além da função de controlar o funcionamento, o usuário poderá escolher a cor dentre as disponíveis na palheta para alterar o led.
-
-Também terá disponível um temporizador no aplicativo, com a função de definir o tempo em que a lampada ficará em funcionamento.
+Na tela principal, irá conter um switch de liga/desliga, junto com uma paleta de cores onde o usuário poderá escolher livremente a cor que preferir e também um temporizador onde escolherá o tempo em minutos e segundos, que desligará o led após o tempo desejado.
 
 A lampada LED RGB vem sendo muito utilizada como forma de enfeitar componentes eletrônicos, por questões de estética, para chamar a atenção dos clientes que desejam deixar seus eletrônicos mais chamativos.
 
-O LED é um componente eletrônico que, quando ocorre passagem de corrente elétrica, emite luz. Possui dois terminais, chamados de anodo (positivo) e catodo (negativo).
+O LED RGB é um componente eletrônico que, quando ocorre passagem de corrente elétrica, emite luz. Possui quatro terminais chamados de catodo R, anodo comum (positivo) , catodo B e catodo G em ordem padrão.
 
 
 [Sobre leds](http://www.revoled.com.br/artigo/saiba-o-que-e-led-rgb)
