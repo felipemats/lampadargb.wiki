@@ -25,7 +25,7 @@
 **E** o led troca para a cor desejada ao receber os comandos  
 **E** envia a confirmação da atuação
 
-**Cenário 3: Falha **
+**Cenário 3: Falha**
   
 **Dado que** o computador está ligado  
 **E** o estado do led consta como ligado no sistema  
